@@ -2,7 +2,7 @@
 ## FastGraph Events
 * Init
 * [Draw](https://github.com/SanjaLV/FastGraph/wiki/Draw)
-* [KEY_PRESSED](https://github.com/SanjaLV/FastGraph/wiki/KEY_PRESSED)
+* [Key_Pressed](https://github.com/SanjaLV/FastGraph/wiki/KEY_PRESSED)
 * Mouse_Pressed
 
 ## Utilities:
