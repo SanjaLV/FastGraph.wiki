@@ -8,14 +8,14 @@
 ## Utilities:
 * `Clear()`
 * `Paint()`
-* `SetColor()`
+* `SetColor( Red , Green , Blue : LongInt )`
 
 ## Primitives :
-* `Rectangle()`
-* `Pixel()`
-* `Line()`
-* `Polygon()`
-* `Circle()`
+* `Rectangle( X1 , Y1 , X2 , Y2 : LongInt)`
+* `Pixel( X , Y : LongInt)`
+* `Line( X1 , Y1 , X2 , Y2 : LongInt)`
+* `Polygon( Points : Array of TPoint ; Size : LongInt )`
+* `Circle( X , Y , R : LongInt)`
 
 ## Other:
-* `OutText()`
+* `OutText( X , Y , Font : LongInt ; Text : String )`
