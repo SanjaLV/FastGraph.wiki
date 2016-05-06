@@ -3,7 +3,7 @@
 * Init
 * [Draw](https://github.com/SanjaLV/FastGraph/wiki/Draw)
 * [Key_Pressed](https://github.com/SanjaLV/FastGraph/wiki/Key_Pressed)
-* Mouse_Pressed
+* [Mouse_Pressed](https://github.com/SanjaLV/FastGraph/wiki/Mouse_Pressed)
 
 ## Utilities:
 * `Clear()`
