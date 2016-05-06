@@ -1,9 +1,9 @@
 # Documentation
 ## FastGraph Events
-*Init
-*Draw
-*Key_Pressed
-*Mouse_Pressed
+* Init
+* Draw
+* Key_Pressed
+* Mouse_Pressed
 ## Utilities:
 * `Clear()`
 * `Paint()`
