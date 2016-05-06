@@ -1,4 +1,4 @@
-# `Procedure KEY_PRESSED(Key : LongInt ) ;`
+# `Procedure Key_Pressed(Key : LongInt ) ;`
 
 called every time application get input from keyboard
 
