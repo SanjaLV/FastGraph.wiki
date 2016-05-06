@@ -1,5 +1,4 @@
 # Main
+* [FAQ](https://github.com/SanjaLV/FastGraph/wiki/FAQ)
 
-[FAQ](https://github.com/SanjaLV/FastGraph/wiki/FAQ)
-
-Documentation
+* [Documentation](https://github.com/SanjaLV/FastGraph/wiki/Documentation)
